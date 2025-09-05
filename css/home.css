@@ -1,0 +1,190 @@
+.head {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  margin-top: 50px;
+}
+.Head_frame {
+  font-size: 40px;
+}
+.hh1 {
+  color: #8d9097;
+}
+.Head_frame_button {
+  font-size: 20px;
+  width: 200px;
+  height: 50px;
+  border-radius: 50px;
+  color: #ffff;
+  background-color: #ef3738;
+  border: none;
+}
+.hh21 {
+  margin-right: 110px;
+  margin-left: 20px;
+}
+.hh2 {
+  color: #ef3738;
+}
+.hh3 {
+  font-family: cursive;
+  font-size: 30px;
+  color: #ef3738;
+  margin-top: 30px;
+}
+.hh3 .hh31 {
+  margin-right: 180px;
+  margin-left: 35px;
+}
+.hh4 {
+  display: flex;
+  margin-left: 40px;
+  margin-top: 30px;
+}
+.hh5 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 20px;
+  margin-left: 80px;
+  color: #8d9097;
+}
+.anhnen1 {
+  width: 500px;
+  border-radius: 50%;
+  position: absolute;
+  z-index: 12;
+}
+.hh6 {
+  width: 500px;
+  height: 333px;
+  border-radius: 50%;
+  background-color: #2c0000;
+  animation: spin 3s linear infinite;
+}
+.Head_frame_button:hover {
+  background-color: #8d9097;
+}
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+/*  */
+.container {
+  display: flex;
+  justify-content: space-between;
+  width: 75%;
+  margin-top: 50px;
+  margin-bottom: 50px;
+}
+
+.title {
+  font-size: 18px;
+}
+
+.square {
+  width: 350px; /* Chiều rộng*/
+  height: 280px; /* Chiều cao */
+  background-color: #ef3738; /* Màu nền */
+  border-radius: 20px; /* Bo góc  */
+  justify-content: center; /* Căn giữa ngang */
+  align-items: center; /* Căn giữa dọc */
+  text-align: center; /* Đảm bảo văn bản nhiều dòng vẫn căn giữa */
+  color: white; /* Tăng độ rõ chữ */
+  font-size: 16px; /* Chỉnh kích thước chữ */
+  font-weight: bold; /* Làm chữ đậm hơn */
+  padding-top: 20px;
+}
+.square:hover {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+.square {
+  transition: transform 0.3s ease;
+}
+.container .square:nth-child(2) {
+  background-color: #8d9097;
+}
+/*  */
+/* Định dạng chung cho body */
+
+/* Định dạng cho phần text màu xám */
+.gray-text {
+  color: gray;
+  font-size: 14px;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+/* Định dạng cho phần text màu đỏ */
+.red-text {
+  color: #e53835;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* Định dạng cho nút "Đặt lịch học ngay" */
+.btn1 {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: 2px solid #e53835 !important;
+  color: #e53835;
+  text-decoration: none;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: transform 0.3s ease-in-out;
+  border-radius: 3px;
+}
+
+/* Hiệu ứng khi hover vào nút */
+.btn1:hover {
+  background-color: #ef3738;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* Định dạng cho ô chữ màu đỏ lớn */
+.highlight-rectangle {
+  width: 690px;
+  height: 110px;
+  background-color: #ef3738;
+  border-radius: 20px;
+  margin-left: 400px;
+  margin-top: -150px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Định dạng cho text trong rectangle */
+.highlight-text {
+  font-size: 20px;
+  color: #ffffff;
+}
+.hh8 {
+  margin-top: 40px !important;
+  margin-bottom: 50px !important;
+}
+.hh8-1 {
+  display: flex;
+  justify-content: center;
+}
+.hh8-3 {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 90px;
+}
+/*  */
+hh10 {
+  background-color: #8d9097 !important;
+}
+hh9 {
+  background-color: #e53835 !important;
+}
